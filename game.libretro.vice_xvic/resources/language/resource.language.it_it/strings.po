@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.vice\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-12-05 21:00i\n"
-"PO-Revision-Date: 2026-08-23 04:18+0000\n"
+"PO-Revision-Date: 2026-12-07 11:11+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-vice_xvic/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Commodore - VIC-20 (VICE xvic)"
@@ -167,7 +167,7 @@ msgstr "Configura le opzioni audio."
 
 msgctxt "#30129"
 msgid "'True Drive Emulation' & D64/D71 disk image required."
-msgstr "Richiede 'Emulazione unità reale' e un'immagine disco D64/D71."
+msgstr "Richiede 'Emulazione unità disco reale' e un'immagine disco D64/D71."
 
 msgctxt "#30130"
 msgid "TAP tape image required."
@@ -279,7 +279,7 @@ msgstr "'Orizzontale + Verticale' e 'Massimo' rimuovono i bordi completamente."
 
 msgctxt "#30158"
 msgid "Horizontal + Vertical"
-msgstr "Orizzontale + Verticale"
+msgstr "Orizzontale + verticale"
 
 msgctxt "#30159"
 msgid "Horizontal"
@@ -755,7 +755,7 @@ msgstr "99%"
 
 msgctxt "#30271"
 msgid "PAL emulation filter oddline phase. Applies with 'Internal' palette only!"
-msgstr "Fase delle righe dispari del filtro di emulazione PAL. Si applica solo con la palette 'Interna'!"
+msgstr "Fase delle righe dispari del filtro di emulazione PAL. Si applica solo con la palette 'Interno'!"
 
 msgctxt "#30272"
 msgid "'Colodore' is recommended for the most accurate colors."
@@ -763,7 +763,7 @@ msgstr "'Colodore' è consigliata per i colori più accurati."
 
 msgctxt "#30273"
 msgid "Internal"
-msgstr "Interna"
+msgstr "Interno"
 
 msgctxt "#30274"
 msgid "Colodore"
@@ -954,8 +954,8 @@ msgid ""
 "Toggle warp mode during disk and/or tape access if there is no audio output. Mutes 'Drive Sound Emulation', 'Datasette Sound' and 'Audio Leak Emulation' when not ignoring audio.\n"
 "'True Drive Emulation' required with disks!"
 msgstr ""
-"Attiva/disattiva la modalità warp durante l'accesso al disco e/o alla cassetta se non c'è output audio. Silenzia 'Emulazione suono unità', 'Suono Datasette' ed 'Emulazione dispersione audio' quando l'audio non viene ignorato.\n"
-"Richiede 'Emulazione unità reale' con i dischi!"
+"Attiva/disattiva la modalità warp durante l'accesso al disco e/o alla cassetta se non c'è output audio. Silenzia 'Emulazione suono unità disco', 'Suono Datasette' ed 'Emulazione dispersione audio' quando l'audio non viene ignorato.\n"
+"Richiede 'Emulazione unità disco reale' con i dischi!"
 
 msgctxt "#30321"
 msgid "Ignore audio"
@@ -991,7 +991,7 @@ msgid ""
 "Required for 'JiffyDOS', 'Automatic Load Warp' and LED driver interface!"
 msgstr ""
 "Il caricamento è molto più lento, ma alcuni giochi lo richiedono.\n"
-"Necessario per 'JiffyDOS', 'Warp caricamento automatico' e l'interfaccia driver LED!"
+"Necessario per 'JiffyDOS', 'Warp automatico al caricamento' e l'interfaccia driver LED!"
 
 msgctxt "#30329"
 msgid "Required for printer device, but causes loading issues on rare cases."
@@ -1245,7 +1245,7 @@ msgstr "Simbolica (definita dall'utente)"
 
 msgctxt "#30387"
 msgid "Replace the mapped button with turbo fire button."
-msgstr "Sostituisce il pulsante mappato con il pulsante fuoco rapido."
+msgstr "Sostituisce il pulsante mappato con il pulsante fuoco turbo."
 
 msgctxt "#30388"
 msgid "RetroPad B"
@@ -1295,11 +1295,11 @@ msgstr ""
 
 msgctxt "#30397"
 msgid "2 frames"
-msgstr "2 fotogrammi"
+msgstr "2 frame"
 
 msgctxt "#30398"
 msgid "4 frames"
-msgstr "4 fotogrammi"
+msgstr "4 frame"
 
 msgctxt "#30399"
 msgid "6 frames"
@@ -1403,11 +1403,11 @@ msgstr "Koalapad"
 
 msgctxt "#30424"
 msgid "Light Pen (Up trigger)"
-msgstr "Penna ottica (trigger in alto)"
+msgstr "Penna ottica (grilletto in alto)"
 
 msgctxt "#30425"
 msgid "Light Pen (Left trigger)"
-msgstr "Penna ottica (trigger a sinistra)"
+msgstr "Penna ottica (grilletto sinistro)"
 
 msgctxt "#30426"
 msgid "Light Pen (Datel)"
@@ -1431,19 +1431,19 @@ msgstr "Ruota i pulsanti frontali in senso orario e/o rende il 2° fuoco equival
 
 msgctxt "#30431"
 msgid "B = Fire, A = 2nd fire"
-msgstr "B = Fuoco, A = 2° fuoco"
+msgstr "B = fuoco, A = 2° fuoco"
 
 msgctxt "#30432"
 msgid "B = Fire, A = Up"
-msgstr "B = Fuoco, A = Su"
+msgstr "B = fuoco, A = su"
 
 msgctxt "#30433"
 msgid "Y = Fire, B = 2nd fire"
-msgstr "Y = Fuoco, B = 2° fuoco"
+msgstr "Y = fuoco, B = 2° fuoco"
 
 msgctxt "#30434"
 msgid "Y = Fire, B = Up"
-msgstr "Y = Fuoco, B = Su"
+msgstr "Y = fuoco, B = su"
 
 msgctxt "#30435"
 msgid "Hotkey Mapping"
@@ -1467,15 +1467,15 @@ msgstr "Tastiera Tab"
 
 msgctxt "#30440"
 msgid "Keyboard Return"
-msgstr "Tastiera Invio"
+msgstr "Tastiera Return"
 
 msgctxt "#30441"
 msgid "Keyboard Escape"
-msgstr "Tastiera Esc"
+msgstr "Tastiera Escape"
 
 msgctxt "#30442"
 msgid "Keyboard Space"
-msgstr "Tastiera Spazio"
+msgstr "Tastiera Space"
 
 msgctxt "#30443"
 msgid "Keyboard '"
@@ -1727,7 +1727,7 @@ msgstr "Tastiera Numpad +"
 
 msgctxt "#30505"
 msgid "Keyboard Numpad Enter"
-msgstr "Tastiera Numpad Invio"
+msgstr "Tastiera Numpad Enter"
 
 msgctxt "#30506"
 msgid "Keyboard Numpad ="
@@ -1739,23 +1739,23 @@ msgstr "Tastiera Su"
 
 msgctxt "#30508"
 msgid "Keyboard Down"
-msgstr "Tastiera Giù"
+msgstr "Tastiera giù"
 
 msgctxt "#30509"
 msgid "Keyboard Left"
-msgstr "Tastiera Sinistra"
+msgstr "Tastiera sinistra"
 
 msgctxt "#30510"
 msgid "Keyboard Right"
-msgstr "Tastiera Destra"
+msgstr "Tastiera destra"
 
 msgctxt "#30511"
 msgid "Keyboard Insert"
-msgstr "Tastiera Ins"
+msgstr "Tastiera Insert"
 
 msgctxt "#30512"
 msgid "Keyboard Delete"
-msgstr "Tastiera Canc"
+msgstr "Tastiera Delete"
 
 msgctxt "#30513"
 msgid "Keyboard Home"
@@ -1763,15 +1763,15 @@ msgstr "Tastiera Home"
 
 msgctxt "#30514"
 msgid "Keyboard End"
-msgstr "Tastiera Fine"
+msgstr "Tastiera End"
 
 msgctxt "#30515"
 msgid "Keyboard Page Up"
-msgstr "Tastiera Pag Su"
+msgstr "Tastiera Pag su"
 
 msgctxt "#30516"
 msgid "Keyboard Page Down"
-msgstr "Tastiera Pag Giù"
+msgstr "Tastiera Pag giù"
 
 msgctxt "#30517"
 msgid "Keyboard F1"
@@ -1839,23 +1839,23 @@ msgstr "Tastiera Bloc Maiusc"
 
 msgctxt "#30533"
 msgid "Keyboard Left Shift"
-msgstr "Tastiera Maiusc sinistro"
+msgstr "Tastiera Shift sinistra"
 
 msgctxt "#30534"
 msgid "Keyboard Right Shift"
-msgstr "Tastiera Maiusc destro"
+msgstr "Tastiera Shift destra"
 
 msgctxt "#30535"
 msgid "Keyboard Left Control"
-msgstr "Tastiera Ctrl sinistro"
+msgstr "Tastiera Control sinistra"
 
 msgctxt "#30536"
 msgid "Keyboard Right Control"
-msgstr "Tastiera Ctrl destro"
+msgstr "Tastiera Control destra"
 
 msgctxt "#30537"
 msgid "Keyboard Left Alt"
-msgstr "Tastiera Alt sinistro"
+msgstr "Tastiera Alt sinistra"
 
 msgctxt "#30538"
 msgid "Keyboard Right Alt"
@@ -1875,7 +1875,7 @@ msgstr "Premi il tasto mappato per attivare/disattivare la barra di stato."
 
 msgctxt "#30542"
 msgid "Press the mapped key to toggle turbo fire."
-msgstr "Premi il tasto mappato per attivare/disattivare il fuoco rapido."
+msgstr "Premi il tasto mappato per attivare/disattivare il fuoco turbo."
 
 msgctxt "#30543"
 msgid "Press the mapped key to create/insert/eject a save disk."
@@ -1886,8 +1886,8 @@ msgid ""
 "Press the mapped key to toggle aspect ratio.\n"
 "Toggling disables 'Pixel Aspect Ratio' option until core restart."
 msgstr ""
-"Premi il tasto mappato per cambiare il rapporto d'aspetto.\n"
-"Il cambio disabilita l'opzione 'Rapporto d'aspetto pixel' fino al riavvio del core."
+"Premi il tasto mappato per attivare/disattivare le proporzioni.\n"
+"Il cambio disabilita l'opzione 'Proporzioni pixel' fino al riavvio del core."
 
 msgctxt "#30545"
 msgid "Press the mapped key to toggle crop."
@@ -1951,27 +1951,27 @@ msgstr "Scambia joyport"
 
 msgctxt "#30560"
 msgid "Joystick Up"
-msgstr "Joystick Su"
+msgstr "Joystick su"
 
 msgctxt "#30561"
 msgid "Joystick Down"
-msgstr "Joystick Giù"
+msgstr "Joystick giù"
 
 msgctxt "#30562"
 msgid "Joystick Left"
-msgstr "Joystick Sinistra"
+msgstr "Joystick sinistra"
 
 msgctxt "#30563"
 msgid "Joystick Right"
-msgstr "Joystick Destra"
+msgstr "Joystick destra"
 
 msgctxt "#30564"
 msgid "Joystick Fire"
-msgstr "Joystick Fuoco"
+msgstr "Joystick fuoco"
 
 msgctxt "#30565"
 msgid "Joystick Fire 2"
-msgstr "Joystick Fuoco 2"
+msgstr "Joystick fuoco 2"
 
 msgctxt "#30566"
 msgid "Joystick Fire 3"
@@ -2055,7 +2055,7 @@ msgstr "VKBD: preme 'Invio'. La rimappatura su tasti non da tastiera sovrascrive
 
 msgctxt "#30584"
 msgid "On-Screen Display"
-msgstr "Visualizzazione a schermo"
+msgstr "Visualizzazione su schermo"
 
 msgctxt "#30585"
 msgid "Configure OSD options."
@@ -2119,41 +2119,41 @@ msgid ""
 "- 'Basic': Messages + LEDs\n"
 "- 'Minimal': LED colors only"
 msgstr ""
-"- 'Completo': Joyport + Messaggi + LED\n"
+"- 'Completo': Joyport + messaggi + LED\n"
 "- 'Base': Messaggi + LED\n"
 "- 'Minimo': solo colori LED"
 
 msgctxt "#30600"
 msgid "Bottom Full"
-msgstr "Basso completo"
+msgstr "In basso (completo)"
 
 msgctxt "#30601"
 msgid "Bottom Full Minimal"
-msgstr "Basso completo minimo"
+msgstr "In basso (completo minimo)"
 
 msgctxt "#30602"
 msgid "Bottom Basic"
-msgstr "Basso base"
+msgstr "In basso (base)"
 
 msgctxt "#30603"
 msgid "Bottom Basic Minimal"
-msgstr "Basso base minimo"
+msgstr "In basso (base minimo)"
 
 msgctxt "#30604"
 msgid "Top Full"
-msgstr "Alto completo"
+msgstr "In alto (completo)"
 
 msgctxt "#30605"
 msgid "Top Full Minimal"
-msgstr "Alto completo minimo"
+msgstr "In alto (completo minimo)"
 
 msgctxt "#30606"
 msgid "Top Basic"
-msgstr "Alto base"
+msgstr "In alto (base)"
 
 msgctxt "#30607"
 msgid "Top Basic Minimal"
-msgstr "Alto base minimo"
+msgstr "In alto (base minimo)"
 
 msgctxt "#30608"
 msgid "Show statusbar on startup."
@@ -2197,7 +2197,7 @@ msgstr "Viola"
 
 msgctxt "#30618"
 msgid "Remove borders according to 'Crop Mode'. 'Auto-Disable' stays disabled until content reset."
-msgstr ""
+msgstr "Rimuove i bordi in base alla 'Modalità ritaglio'. 'Disattivazione automatica' resta disabilitata fino al reset del contenuto."
 
 msgctxt "#30619"
 msgid "Model"
@@ -2205,19 +2205,19 @@ msgstr "Modello"
 
 msgctxt "#30620"
 msgid "Memory Expansion"
-msgstr "Unità di espansione RAM"
+msgstr "Espansione di memoria"
 
 msgctxt "#30621"
 msgid "Printer"
-msgstr ""
+msgstr "Stampante"
 
 msgctxt "#30622"
 msgid "Read 'vicerc'"
-msgstr "JiffyDOS"
+msgstr "Leggi 'vicerc'"
 
 msgctxt "#30623"
 msgid "Reset Type"
-msgstr "Leggi 'vicerc'"
+msgstr "Tipo di reset"
 
 msgctxt "#30624"
 msgid "Drive Sound Emulation"
@@ -2225,7 +2225,7 @@ msgstr "Emulazione suono unità disco"
 
 msgctxt "#30625"
 msgid "Datasette Sound"
-msgstr ""
+msgstr "Suono Datasette"
 
 msgctxt "#30626"
 msgid "VIC Audio Leak Emulation"
@@ -2233,7 +2233,7 @@ msgstr "Emulazione dispersione audio VIC"
 
 msgctxt "#30627"
 msgid "Sample Rate"
-msgstr "Mouse analogico con levetta"
+msgstr "Frequenza di campionamento"
 
 msgctxt "#30628"
 msgid "Pixel Aspect Ratio"
@@ -2241,27 +2241,27 @@ msgstr "Proporzioni pixel"
 
 msgctxt "#30629"
 msgid "Crop"
-msgstr "Cartuccia"
+msgstr "Ritaglio"
 
 msgctxt "#30630"
 msgid "Automatic Crop Delay"
-msgstr ""
+msgstr "Ritardo ritaglio automatico"
 
 msgctxt "#30631"
 msgid "Crop Mode"
-msgstr "Proporzioni pixel"
+msgstr "Modalità ritaglio"
 
 msgctxt "#30632"
 msgid "Manual Crop Top"
-msgstr "Modalità zoom"
+msgstr "Ritaglio manuale alto"
 
 msgctxt "#30633"
 msgid "Manual Crop Bottom"
-msgstr "Modalità ritaglio"
+msgstr "Ritaglio manuale basso"
 
 msgctxt "#30634"
 msgid "Manual Crop Left"
-msgstr "Ritaglio modalità zoom"
+msgstr "Ritaglio manuale sinistra"
 
 msgctxt "#30635"
 msgid "Manual Crop Right"
@@ -2309,7 +2309,7 @@ msgstr "Profondità colore"
 
 msgctxt "#30646"
 msgid "Automatic Load Warp"
-msgstr "Reimposta tipo"
+msgstr "Warp automatico al caricamento"
 
 msgctxt "#30647"
 msgid "True Drive Emulation"
@@ -2321,7 +2321,7 @@ msgstr "Trap dispositivo virtuale"
 
 msgctxt "#30649"
 msgid "Floppy MultiDrive"
-msgstr ""
+msgstr "Floppy MultiDrive"
 
 msgctxt "#30650"
 msgid "Floppy Write Protection"
@@ -2333,31 +2333,31 @@ msgstr "Disco di lavoro globale"
 
 msgctxt "#30652"
 msgid "Cartridge"
-msgstr "Protezione da scrittura floppy"
+msgstr "Cartuccia"
 
 msgctxt "#30653"
 msgid "Analog Stick Mouse"
-msgstr "Zona morta del mouse analogico con levetta"
+msgstr "Mouse con levetta analogica"
 
 msgctxt "#30654"
 msgid "Analog Stick Mouse Deadzone"
-msgstr "Velocità della levetta del mouse analogico"
+msgstr "Zona morta del mouse con levetta analogica"
 
 msgctxt "#30655"
 msgid "Left Analog Stick Mouse Speed"
-msgstr ""
+msgstr "Velocità del mouse con levetta analogica sinistra"
 
 msgctxt "#30656"
 msgid "Right Analog Stick Mouse Speed"
-msgstr ""
+msgstr "Velocità del mouse con levetta analogica destra"
 
 msgctxt "#30657"
 msgid "D-Pad Mouse Speed"
-msgstr "Velocità del mouse"
+msgstr "Velocità del mouse con D-Pad"
 
 msgctxt "#30658"
 msgid "Mouse Speed"
-msgstr "Pass-through tastiera"
+msgstr "Velocità del mouse"
 
 msgctxt "#30659"
 msgid "Keyboard Pass-through"
@@ -2365,7 +2365,7 @@ msgstr "Pass-through tastiera"
 
 msgctxt "#30660"
 msgid "Datasette Hotkeys"
-msgstr "Mappature tastiera Keyrah"
+msgstr "Tasti rapidi Datasette"
 
 msgctxt "#30661"
 msgid "Keyrah Keypad Mappings"
@@ -2373,63 +2373,63 @@ msgstr "Mappature tastiera Keyrah"
 
 msgctxt "#30662"
 msgid "Keyboard Keymap"
-msgstr ""
+msgstr "Mappatura tasti della tastiera"
 
 msgctxt "#30663"
 msgid "Turbo Fire"
-msgstr "L2"
+msgstr "Fuoco turbo"
 
 msgctxt "#30664"
 msgid "Turbo Button"
-msgstr "R2"
+msgstr "Pulsante turbo"
 
 msgctxt "#30665"
 msgid "Turbo Pulse"
-msgstr "L3"
+msgstr "Turbo Pulse"
 
 msgctxt "#30666"
 msgid "Userport Joystick Adapter"
-msgstr "R3"
+msgstr "Adattatore joystick Userport"
 
 msgctxt "#30667"
 msgid "Joystick Port Type"
-msgstr ""
+msgstr "Tipo di porta joystick"
 
 msgctxt "#30668"
 msgid "RetroPad Face Button Options"
-msgstr ""
+msgstr "Opzioni dei pulsanti frontali del RetroPad"
 
 msgctxt "#30669"
 msgid "Toggle Turbo Fire"
-msgstr "Zona morta del mouse analogico con levetta"
+msgstr "Attiva/disattiva fuoco turbo"
 
 msgctxt "#30670"
 msgid "Toggle Save Disk"
-msgstr "Velocità della levetta del mouse analogico"
+msgstr "Attiva/disattiva disco di salvataggio"
 
 msgctxt "#30671"
 msgid "Toggle Aspect Ratio"
-msgstr "Pass-through tastiera"
+msgstr "Attiva/disattiva proporzioni"
 
 msgctxt "#30672"
 msgid "Toggle Crop"
-msgstr "Attiva/disattiva modalità zoom"
+msgstr "Attiva/disattiva ritaglio"
 
 msgctxt "#30673"
 msgid "Toggle Datasette Hotkeys"
-msgstr "Attiva/disattiva tasti di scelta rapida Datasette"
+msgstr "Attiva/disattiva tasti rapidi Datasette"
 
 msgctxt "#30674"
 msgid "Datasette PLAY"
-msgstr ""
+msgstr "Datasette riproduci"
 
 msgctxt "#30675"
 msgid "Datasette STOP"
-msgstr "Attiva/disattiva tastiera virtuale"
+msgstr "Datasette arresta"
 
 msgctxt "#30676"
 msgid "Datasette REWIND"
-msgstr "Attiva/disattiva barra di stato"
+msgstr "Datasette riavvolgi"
 
 msgctxt "#30677"
 msgid "Datasette F.FWD"
@@ -2437,139 +2437,139 @@ msgstr "Datasette avanti veloce"
 
 msgctxt "#30678"
 msgid "Datasette RESET"
-msgstr ""
+msgstr "Datasette reset"
 
 msgctxt "#30679"
 msgid "Reset"
-msgstr "Velocità del mouse del D-Pad"
+msgstr "Reimposta"
 
 msgctxt "#30680"
 msgid "Hold Warp Mode"
-msgstr "Velocità del mouse"
+msgstr "Mantieni modalità warp"
 
 msgctxt "#30681"
 msgid "Up"
-msgstr ""
+msgstr "Su"
 
 msgctxt "#30682"
 msgid "Down"
-msgstr "Reset"
+msgstr "Giù"
 
 msgctxt "#30683"
 msgid "Left"
-msgstr "Destra"
+msgstr "Sinistra"
 
 msgctxt "#30684"
 msgid "Right"
-msgstr "Attiva/disattiva proporzioni"
+msgstr "Destra"
 
 msgctxt "#30685"
 msgid "B"
-msgstr "Attiva/disattiva modalità zoom"
+msgstr "B"
 
 msgctxt "#30686"
 msgid "A"
-msgstr "Attiva/disattiva ritaglio"
+msgstr "A"
 
 msgctxt "#30687"
 msgid "Y"
-msgstr "Seleziona"
+msgstr "Y"
 
 msgctxt "#30688"
 msgid "X"
-msgstr "Y"
+msgstr "X"
 
 msgctxt "#30689"
 msgid "Select"
-msgstr "Avvia"
+msgstr "Seleziona"
 
 msgctxt "#30690"
 msgid "Start"
-msgstr "L"
+msgstr "Start"
 
 msgctxt "#30691"
 msgid "L"
-msgstr "R"
+msgstr "L"
 
 msgctxt "#30692"
 msgid "R"
-msgstr "L2"
+msgstr "R"
 
 msgctxt "#30693"
 msgid "L2"
-msgstr "Su"
+msgstr "L2"
 
 msgctxt "#30694"
 msgid "R2"
-msgstr "Giù"
+msgstr "R2"
 
 msgctxt "#30695"
 msgid "L3"
-msgstr "Sinistra"
+msgstr "L3"
 
 msgctxt "#30696"
 msgid "R3"
-msgstr "Destra"
+msgstr "R3"
 
 msgctxt "#30697"
 msgid "Left Analog > Up"
-msgstr ""
+msgstr "Levetta sinistra > Su"
 
 msgctxt "#30698"
 msgid "Left Analog > Down"
-msgstr ""
+msgstr "Levetta sinistra > Giù"
 
 msgctxt "#30699"
 msgid "Left Analog > Left"
-msgstr ""
+msgstr "Levetta sinistra > Sinistra"
 
 msgctxt "#30700"
 msgid "Left Analog > Right"
-msgstr ""
+msgstr "Levetta sinistra > Destra"
 
 msgctxt "#30701"
 msgid "Right Analog > Up"
-msgstr ""
+msgstr "Levetta destra > Su"
 
 msgctxt "#30702"
 msgid "Right Analog > Down"
-msgstr ""
+msgstr "Levetta destra > Giù"
 
 msgctxt "#30703"
 msgid "Right Analog > Left"
-msgstr ""
+msgstr "Levetta destra > Sinistra"
 
 msgctxt "#30704"
 msgid "Right Analog > Right"
-msgstr ""
+msgstr "Levetta destra > Destra"
 
 msgctxt "#30705"
 msgid "Virtual KBD Theme"
-msgstr "Tema KBD virtuale"
+msgstr "Tema tastiera virtuale"
 
 msgctxt "#30706"
 msgid "Virtual KBD Transparency"
-msgstr "Trasparenza KBD virtuale"
+msgstr "Trasparenza tastiera virtuale"
 
 msgctxt "#30707"
 msgid "Virtual KBD Dimming"
-msgstr "Profondità colore"
+msgstr "Oscuramento tastiera virtuale"
 
 msgctxt "#30708"
 msgid "Statusbar Mode"
-msgstr "Tema KBD virtuale"
+msgstr "Modalità barra di stato"
 
 msgctxt "#30709"
 msgid "Statusbar Startup"
-msgstr "Trasparenza KBD virtuale"
+msgstr "Barra di stato all'avvio"
 
 msgctxt "#30710"
 msgid "Statusbar Messages"
-msgstr "Dimmerazione KBD virtuale"
+msgstr "Messaggi della barra di stato"
 
 msgctxt "#30711"
 msgid "Light Pen/Gun Pointer Color"
-msgstr "Modalità barra di stato"
+msgstr "Colore del puntatore penna/pistola ottica"
 
 #~ msgctxt "#30001"
 #~ msgid "System > Model"
