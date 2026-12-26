@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.vice\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-12-05 21:00i\n"
-"PO-Revision-Date: 2026-12-26 06:54+0000\n"
+"PO-Revision-Date: 2026-12-26 11:33+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-vice_xvic/sv_se/>\n"
 "Language: sv_se\n"
@@ -139,7 +139,7 @@ msgstr ""
 "- 'Autostart' gör en fullständig återställning och kör innehållet igen.\n"
 "- 'Soft' behåller en del kod i minnet.\n"
 "- 'Hard' tömmer hela minnet.\n"
-"- 'Freeze' är för kassetter."
+"- 'Freeze' används för kassetter."
 
 msgctxt "#30123"
 msgid "Autostart"
@@ -355,7 +355,7 @@ msgstr "0%"
 
 msgctxt "#30171"
 msgid "10%"
-msgstr "10 %"
+msgstr "10%"
 
 msgctxt "#30172"
 msgid "50%"
@@ -451,7 +451,7 @@ msgstr "22%"
 
 msgctxt "#30195"
 msgid "23%"
-msgstr "23 %"
+msgstr "23%"
 
 msgctxt "#30196"
 msgid "24%"
@@ -759,7 +759,7 @@ msgstr "Fas för udda linjer i PAL-emuleringsfiltret. Gäller endast med palette
 
 msgctxt "#30272"
 msgid "'Colodore' is recommended for the most accurate colors."
-msgstr "'Colodore' rekommenderas för mest korrekta färger."
+msgstr "'Colodore' rekommenderas för mest naturtrogna färger."
 
 msgctxt "#30273"
 msgid "Internal"
@@ -954,7 +954,7 @@ msgid ""
 "Toggle warp mode during disk and/or tape access if there is no audio output. Mutes 'Drive Sound Emulation', 'Datasette Sound' and 'Audio Leak Emulation' when not ignoring audio.\n"
 "'True Drive Emulation' required with disks!"
 msgstr ""
-"Växla varpläge vid disk- och/eller bandåtkomst om inget ljud matas ut. Tystar 'Drive Sound Emulation', 'Datasette Sound' och 'Audio Leak Emulation' när ljudet inte ignoreras.\n"
+"Växla varpläge vid disk- eller bandåtkomst om inget ljud matas ut. Tystar 'Drive Sound Emulation', 'Datasette Sound' och 'Audio Leak Emulation' när ljudet inte ignoreras.\n"
 "'True Drive Emulation' krävs för diskar!"
 
 msgctxt "#30321"
@@ -1083,7 +1083,7 @@ msgstr "Avstånd från spakens mitt som krävs för att registrera inmatning."
 
 msgctxt "#30349"
 msgid "Mouse speed for left analog stick."
-msgstr "Mushastighet för vänster analoga spak."
+msgstr "Mushastighet för vänster analogspak."
 
 msgctxt "#30350"
 msgid "110%"
@@ -1159,7 +1159,7 @@ msgstr "290%"
 
 msgctxt "#30368"
 msgid "Mouse speed for right analog stick."
-msgstr "Mushastighet för höger analoga spak."
+msgstr "Mushastighet för höger analogspak."
 
 msgctxt "#30369"
 msgid "Mouse speed for directional pad."
@@ -1451,7 +1451,7 @@ msgstr "Tilldelning av snabbknappar"
 
 msgctxt "#30436"
 msgid "Configure keyboard hotkey mapping options."
-msgstr "Konfigurera tilldelningen av snabbknappar på tangentbordet."
+msgstr "Konfigurera tilldelningen av snabbtangenter på tangentbordet."
 
 msgctxt "#30437"
 msgid "Press the mapped key to toggle the virtual keyboard."
@@ -1835,23 +1835,23 @@ msgstr "Tangentbord F15"
 
 msgctxt "#30532"
 msgid "Keyboard Caps Lock"
-msgstr "Tangentbord Caps Lock"
+msgstr "Tangentbord Skiftlås"
 
 msgctxt "#30533"
 msgid "Keyboard Left Shift"
-msgstr "Tangentbord Vänster Shift"
+msgstr "Tangentbord Vänster skift"
 
 msgctxt "#30534"
 msgid "Keyboard Right Shift"
-msgstr "Tangentbord Höger Shift"
+msgstr "Tangentbord Höger skift"
 
 msgctxt "#30535"
 msgid "Keyboard Left Control"
-msgstr "Tangentbord Vänster Control"
+msgstr "Tangentbord Vänster Ctrl"
 
 msgctxt "#30536"
 msgid "Keyboard Right Control"
-msgstr "Tangentbord Höger Control"
+msgstr "Tangentbord Höger Ctrl"
 
 msgctxt "#30537"
 msgid "Keyboard Left Alt"
@@ -1875,7 +1875,7 @@ msgstr "Tryck på den tilldelade tangenten för att visa eller dölja statusfäl
 
 msgctxt "#30542"
 msgid "Press the mapped key to toggle turbo fire."
-msgstr "Tryck på den tilldelade tangenten för att slå på eller av turbofire."
+msgstr "Tryck på den tilldelade tangenten för att slå på eller av turbofyrning."
 
 msgctxt "#30543"
 msgid "Press the mapped key to create/insert/eject a save disk."
@@ -1899,11 +1899,11 @@ msgstr "Tryck på den tilldelade tangenten för att växla snabbknapparna för D
 
 msgctxt "#30547"
 msgid "Press play on tape."
-msgstr "Tryck på uppspelning på bandet."
+msgstr "Tryck på bandspelarens uppspelningsknapp."
 
 msgctxt "#30548"
 msgid "Press stop on tape."
-msgstr "Tryck på stopp på bandet."
+msgstr "Tryck på bandspelarens stoppknapp."
 
 msgctxt "#30549"
 msgid "Press rewind on tape."
@@ -1939,15 +1939,15 @@ msgstr "Utan tilldelning används styrspak upp som standard."
 
 msgctxt "#30557"
 msgid "Toggle Virtual Keyboard"
-msgstr "Växla virtuellt tangentbord"
+msgstr "Visa eller dölj virtuellt tangentbord"
 
 msgctxt "#30558"
 msgid "Toggle Statusbar"
-msgstr "Växla statusfält"
+msgstr "Visa eller dölj statusfält"
 
 msgctxt "#30559"
 msgid "Switch Joyport"
-msgstr "Byt styrport"
+msgstr "Växla styrport"
 
 msgctxt "#30560"
 msgid "Joystick Up"
@@ -1967,35 +1967,35 @@ msgstr "Styrspak höger"
 
 msgctxt "#30564"
 msgid "Joystick Fire"
-msgstr "Styrspak eld"
+msgstr "Styrspakens avfyrningsknapp"
 
 msgctxt "#30565"
 msgid "Joystick Fire 2"
-msgstr "Styrspak eld 2"
+msgstr "Styrspakens avfyrningsknapp 2"
 
 msgctxt "#30566"
 msgid "Joystick Fire 3"
-msgstr "Styrspak eld 3"
+msgstr "Styrspakens avfyrningsknapp 3"
 
 msgctxt "#30567"
 msgid "Other Joyport Up"
-msgstr "Annan styrport upp"
+msgstr "Annan styrport: upp"
 
 msgctxt "#30568"
 msgid "Other Joyport Down"
-msgstr "Annan styrport ned"
+msgstr "Annan styrport: ned"
 
 msgctxt "#30569"
 msgid "Other Joyport Left"
-msgstr "Annan styrport vänster"
+msgstr "Annan styrport: vänster"
 
 msgctxt "#30570"
 msgid "Other Joyport Right"
-msgstr "Annan styrport höger"
+msgstr "Annan styrport: höger"
 
 msgctxt "#30571"
 msgid "Other Joyport Fire"
-msgstr "Annan styrport eld"
+msgstr "Annan styrport: avfyrning"
 
 msgctxt "#30572"
 msgid "Mouse Slower"
@@ -2213,7 +2213,7 @@ msgstr "Skrivare"
 
 msgctxt "#30622"
 msgid "Read 'vicerc'"
-msgstr "Läs \"vicerc"
+msgstr "Läs 'vicerc'"
 
 msgctxt "#30623"
 msgid "Reset Type"
@@ -2237,7 +2237,7 @@ msgstr "Samplingsfrekvens"
 
 msgctxt "#30628"
 msgid "Pixel Aspect Ratio"
-msgstr "Bildförhållande per bildpunkt"
+msgstr "Bildpunktsförhållande"
 
 msgctxt "#30629"
 msgid "Crop"
@@ -2309,7 +2309,7 @@ msgstr "Färgdjup"
 
 msgctxt "#30646"
 msgid "Automatic Load Warp"
-msgstr "Automatisk Load Warp"
+msgstr "Automatiskt inläsningsvarpläge"
 
 msgctxt "#30647"
 msgid "True Drive Emulation"
@@ -2317,11 +2317,11 @@ msgstr "True Drive-emulering"
 
 msgctxt "#30648"
 msgid "Virtual Device Traps"
-msgstr "Traps för virtuella enheter"
+msgstr "Fångst av anrop till virtuella enheter"
 
 msgctxt "#30649"
 msgid "Floppy MultiDrive"
-msgstr "Diskett MultiDrive"
+msgstr "Diskettflerenhet"
 
 msgctxt "#30650"
 msgid "Floppy Write Protection"
@@ -2337,23 +2337,23 @@ msgstr "Kassett"
 
 msgctxt "#30653"
 msgid "Analog Stick Mouse"
-msgstr "Analog spak-mus"
+msgstr "Mus med analogspak"
 
 msgctxt "#30654"
 msgid "Analog Stick Mouse Deadzone"
-msgstr "Dödzon för analog spak-mus"
+msgstr "Dödzon för mus med analogspak"
 
 msgctxt "#30655"
 msgid "Left Analog Stick Mouse Speed"
-msgstr "Mushastighet för vänster analog spak"
+msgstr "Mushastighet för vänster analogspak"
 
 msgctxt "#30656"
 msgid "Right Analog Stick Mouse Speed"
-msgstr "Mushastighet för höger analog spak"
+msgstr "Mushastighet för höger analogspak"
 
 msgctxt "#30657"
 msgid "D-Pad Mouse Speed"
-msgstr "Mushastighet för riktningsknappar"
+msgstr "Mushastighet för styrkorset"
 
 msgctxt "#30658"
 msgid "Mouse Speed"
@@ -2369,7 +2369,7 @@ msgstr "Snabbtangenter för datasette"
 
 msgctxt "#30661"
 msgid "Keyrah Keypad Mappings"
-msgstr "Mappningar för Keyrah-tangentbord"
+msgstr "Tilldelningar för Keyrah-knappsatsen"
 
 msgctxt "#30662"
 msgid "Keyboard Keymap"
@@ -2377,23 +2377,23 @@ msgstr "Tangentbordsmappningar"
 
 msgctxt "#30663"
 msgid "Turbo Fire"
-msgstr "Turbo-avfyrning"
+msgstr "Turbofyrning"
 
 msgctxt "#30664"
 msgid "Turbo Button"
-msgstr "Turbo-knapp"
+msgstr "Turboknapp"
 
 msgctxt "#30665"
 msgid "Turbo Pulse"
-msgstr "Turbo-puls"
+msgstr "Turbopuls"
 
 msgctxt "#30666"
 msgid "Userport Joystick Adapter"
-msgstr "Userport Joystick-adapter"
+msgstr "Styrspaksadapter för användarporten"
 
 msgctxt "#30667"
 msgid "Joystick Port Type"
-msgstr "Typ av joystickport"
+msgstr "Typ av styrspaksport"
 
 msgctxt "#30668"
 msgid "RetroPad Face Button Options"
@@ -2405,7 +2405,7 @@ msgstr "Växla turboavfyrning"
 
 msgctxt "#30670"
 msgid "Toggle Save Disk"
-msgstr "Växla sparningsdisk"
+msgstr "Växla sparskiva"
 
 msgctxt "#30671"
 msgid "Toggle Aspect Ratio"
@@ -2445,7 +2445,7 @@ msgstr "Omstart"
 
 msgctxt "#30680"
 msgid "Hold Warp Mode"
-msgstr "Hold Warp-läge"
+msgstr "Håll ned för varpläge"
 
 msgctxt "#30681"
 msgid "Up"
@@ -2481,7 +2481,7 @@ msgstr "X"
 
 msgctxt "#30689"
 msgid "Select"
-msgstr "Select"
+msgstr "Välj"
 
 msgctxt "#30690"
 msgid "Start"
@@ -2513,47 +2513,47 @@ msgstr "R3"
 
 msgctxt "#30697"
 msgid "Left Analog > Up"
-msgstr "Vänster analog > Upp"
+msgstr "Vänster analogspak > Upp"
 
 msgctxt "#30698"
 msgid "Left Analog > Down"
-msgstr "Vänster analog > Ner"
+msgstr "Vänster analogspak > Ner"
 
 msgctxt "#30699"
 msgid "Left Analog > Left"
-msgstr "Vänster analog > Vänster"
+msgstr "Vänster analogspak > Vänster"
 
 msgctxt "#30700"
 msgid "Left Analog > Right"
-msgstr "Vänster analog > Höger"
+msgstr "Vänster analogspak > Höger"
 
 msgctxt "#30701"
 msgid "Right Analog > Up"
-msgstr "Höger analog > Upp"
+msgstr "Höger analogspak > Upp"
 
 msgctxt "#30702"
 msgid "Right Analog > Down"
-msgstr "Höger analog > Ner"
+msgstr "Höger analogspak > Ner"
 
 msgctxt "#30703"
 msgid "Right Analog > Left"
-msgstr "Höger analog > Vänster"
+msgstr "Höger analogspak > Vänster"
 
 msgctxt "#30704"
 msgid "Right Analog > Right"
-msgstr "Höger analog > Höger"
+msgstr "Höger analogspak > Höger"
 
 msgctxt "#30705"
 msgid "Virtual KBD Theme"
-msgstr "Virtuellt KBD-tema"
+msgstr "Virtuellt tangentbordstema"
 
 msgctxt "#30706"
 msgid "Virtual KBD Transparency"
-msgstr "Virtuell KBD-genomskinlighet"
+msgstr "Det virtuella tangentbordets genomskinlighet"
 
 msgctxt "#30707"
 msgid "Virtual KBD Dimming"
-msgstr "Virtuell KBD-dimning"
+msgstr "Nedtoning av virtuellt tangentbord"
 
 msgctxt "#30708"
 msgid "Statusbar Mode"
@@ -2569,7 +2569,7 @@ msgstr "Meddelanden för statusfält"
 
 msgctxt "#30711"
 msgid "Light Pen/Gun Pointer Color"
-msgstr "Färg på ljuspennan/pistolpekaren"
+msgstr "Pekarfärg för ljuspenna och ljuspistol"
 
 #~ msgctxt "#30150"
 #~ msgid "Remove borders according to 'Crop Mode'."
